@@ -1,8 +1,8 @@
 Welcome to the Resto-Manager wiki!
 
-[Latest Release]
-[Run DB Script]
-[Deployment
+* [Latest Release]
+* [Run DB Script]
+* [Deployment
 
 #### Project Management
 * [Meetings](wiki/Meetings)
