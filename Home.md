@@ -12,8 +12,8 @@ Welcome to the Resto-Manager wiki!
 * [Domain Model](wiki/Model-Domain)
 * [User stories](wiki/User-Stories)
 * [Requirements](wiki/Requirements)
-* [Folder Structure]
-* [Paper Prototype]
+* [Folder Structure](wiki/Folder-Strucure)
+* [Paper Prototype](wiki/Paper-Prototype)
 
 #### Architecture
 * [Architecture](wiki/Architecture)
